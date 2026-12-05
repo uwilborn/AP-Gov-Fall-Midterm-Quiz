@@ -5,7 +5,7 @@ The quiz will end when all the questions are answered OR the time runs out.
 
 The Challenge Coding Quiz links are:
 
-Github Website: https://github.com/uwilborn/Challenge-Coding-Quiz.git
+Github Website: https://github.com/uwilborn/AP-Gov-Fall-Midterm-Quiz
 Deployed Website:  https://uwilborn.github.io/AP-Gov-Fall-Midterm-Quiz/
 
 
