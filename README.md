@@ -1,8 +1,6 @@
-# AP Government Vocabulary Challenge Quiz
+# AP Government Fall Mid-term Practice Quiz
 
-The challenge quiz cyces through 10 questions in 60 seconds. 
-It deducts 3 seconds from the clock for wrong answers.
-One point is added to the score for right answers.
+The Practice quiz cycles through a series of questions and returns an explanation of the correct answer. 
 The quiz will end when all the questions are answered OR the time runs out.
 
 The Challenge Coding Quiz links are:
