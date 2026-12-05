@@ -1,1 +1,92 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>AP Gov Fall Review</title><link rel="stylesheet" href="style.css"></head><body><main><header><small>AP U.S. GOVERNMENT &amp; POLITICS</small><h1>Fall semester review</h1><p><span id="bankStatus">Loading question bank…</span></p></header><section><label>Unit <select id="unit"><option>All</option><option>Unit 1</option><option>Unit 2</option></select></label> <label>Questions <select id="count"><option>25</option><option>10</option><option>50</option><option>100</option><option>All</option></select></label> <button id="start" disabled>Start / restart</button></section><section id="quiz" aria-live="polite"><p id="score"></p><progress id="progress" value="0" max="1"></progress><p id="topic"></p><h2 id="question"></h2><div id="options"></div><div id="feedback" hidden></div><button id="next" hidden>Next question</button><button id="retry" hidden>Retry missed questions</button></section></main><script src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js" defer></script><script src="script.js" defer></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>AP Gov Fall Review</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main>
+
+    <header>
+        <small>AP U.S. GOVERNMENT &amp; POLITICS</small>
+        <h1>Fall Semester Review</h1>
+
+        <p>
+            <span id="bankStatus">
+                Loading question bank…
+            </span>
+        </p>
+    </header>
+
+    <section>
+
+        <label>
+            Unit
+            <select id="unit">
+                <option>All</option>
+                <option>Unit 1</option>
+                <option>Unit 2</option>
+            </select>
+        </label>
+
+        <label>
+            Questions
+            <select id="count">
+                <option>25</option>
+                <option>10</option>
+                <option>50</option>
+                <option>100</option>
+                <option>All</option>
+            </select>
+        </label>
+
+        <button id="start" disabled>
+            Start / Restart
+        </button>
+
+    </section>
+
+    <section id="quiz" aria-live="polite">
+
+        <p id="score"></p>
+
+        <progress id="progress" value="0" max="1">
+        </progress>
+
+        <p id="topic"></p>
+
+        <h2 id="question"></h2>
+
+        <div id="options"></div>
+
+        <div id="feedback" hidden></div>
+
+        <button id="next" hidden>
+            Next Question
+        </button>
+
+        <button id="retry" hidden>
+            Retry Missed Questions
+        </button>
+
+    </section>
+
+</main>
+
+<!-- Excel Spreadsheet Reader -->
+<script
+    src="https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js"
+    defer>
+</script>
+
+<!-- AP Government Quiz Logic -->
+<script src="script.js" defer></script>
+
+</body>
+</html>
